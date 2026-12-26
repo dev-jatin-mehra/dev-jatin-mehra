@@ -18,8 +18,8 @@ $ cat tech-stack.txt
 ```
 
 ```
-Languages     →  TypeScript, C++
-Frontend      →  React, GSAP, Streamlit
+Languages     →  TypeScript, C++, Java
+Frontend      →  React, GSAP, Angular
 Backend       →  Express, Microservices, NGINX
 Databases     →  Supabase, MongoDB
 DevOps        →  Docker, GitHub Actions, Vercel, AWS (S3 · IAM · EC2)
